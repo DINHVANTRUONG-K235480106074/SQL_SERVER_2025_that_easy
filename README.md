@@ -1,0 +1,1 @@
+# SQL_SERVER_2025_that_easy
